@@ -1,5 +1,5 @@
 const username = "garciakim";
-const apiUrl = `https://api.github.com/users/${username}/repos?&sort=updated`;
+const apiUrl = `https://api.github.com/users/${username}/repos?&sort=created`;
 const projList = document.querySelector('.projects');
 const errMesjj = "You know how they say 'curiosity killed the cat'? Well, apparently, it also killed my GitHub account. I was just trying to show it some love and teach it some new tricks, but it decided to turn on me like a rabid dog! The code went rogue and started doing things that even my wildest dreams couldn't have conjured up. <br><br> Sigh, why do I always end up angering the tech gods?";
  
